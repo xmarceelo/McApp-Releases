@@ -1,0 +1,8 @@
+version: 0.12.0
+files:
+  - url: McApp-0.12.0-Setup.exe
+    sha512: eTeei/xCVIxGcsWCde1eEGo8uio39KQ7OBn8xARrSu2CBWFagAqcRFjs5rBkQpF1/sQqHQeLFQzQ3hpDV/+Qew==
+    size: 82424388
+path: McApp-0.12.0-Setup.exe
+sha512: eTeei/xCVIxGcsWCde1eEGo8uio39KQ7OBn8xARrSu2CBWFagAqcRFjs5rBkQpF1/sQqHQeLFQzQ3hpDV/+Qew==
+releaseDate: '2026-07-23T13:27:56.762Z'
